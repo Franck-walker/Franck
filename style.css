@@ -1,9 +1,8 @@
-:root{--bg:#f4f6f9;--surface:rgba(255,255,255,.93);--ink:#14243b;--muted:#4f6179;--line:#d3dbe6;--accent:#1f5fa8;--accent-soft:#e1ecf8;--gold:#e5a823}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1a2b;--surface:rgba(22,38,58,.93);--ink:#eaf1f8;--muted:#a3b4c8;--line:#2b405a;--accent:#7fb2ea;--accent-soft:#1b3250}}
+:root{--bg:#fff;--surface:#fff;--ink:#10233d;--muted:#4a5a70;--line:#d8e0ea;--accent:#14508f;--accent-soft:#eef3f9;--gold:#14508f}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg) url(images/bg-circuit.svg) center top/420px;color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.05rem;line-height:1.7}
-h1,h2,h3,.menu a,.btn,.date,.chip,.logo,.k{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif}
+body{background:#fff;color:var(--ink);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:1.05rem;line-height:1.7}
+h1,h2,h3,.menu a,.btn,.date,.chip,.logo,.k{font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 2rem;border-bottom:3px solid var(--gold);position:sticky;top:0;background:var(--bg);z-index:5}
@@ -22,7 +21,7 @@ h2.sub{font-size:1.5rem;font-weight:800;margin:3rem 0 1.2rem;padding-left:.8rem;
 .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .hero-text{padding:3.5rem;display:flex;flex-direction:column;justify-content:center;background:var(--surface)}
 .hero-text h1{font-size:clamp(2.6rem,5vw,4.2rem);font-weight:800;line-height:1.02;letter-spacing:-.02em}
-.role{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.2rem;margin-top:.5rem}
+.role{font-family:"IBM Plex Sans",sans-serif;font-weight:700;font-size:1.2rem;margin-top:.5rem}
 .search{color:var(--accent);font-style:italic;margin-bottom:1.5rem}
 .about{border-left:4px solid var(--gold);padding-left:1.4rem;max-width:54ch}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
@@ -62,8 +61,8 @@ figure.photo figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}
 .contact-list{display:grid;gap:1rem;max-width:560px}
 .contact-list a{display:block;padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;text-decoration:none}
 .contact-list a:hover{border-color:var(--accent)}
-.contact-list b{font-family:"Bricolage Grotesque",sans-serif;display:block}
-.back{display:inline-block;margin-top:3rem;color:var(--accent);font-family:"Bricolage Grotesque",sans-serif;font-weight:700;text-decoration:none}
+.contact-list b{font-family:"IBM Plex Sans",sans-serif;display:block}
+.back{display:inline-block;margin-top:3rem;color:var(--accent);font-family:"IBM Plex Sans",sans-serif;font-weight:700;text-decoration:none}
 @media (max-width:860px){
  .top{padding:.7rem 1rem}
  .hero{grid-template-columns:1fr}
@@ -96,7 +95,7 @@ figure.photo figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}
 .slide-controls button:not(.dot) {
   padding: .6rem 1.2rem; border: 0; border-radius: 8px; cursor: pointer;
   background: var(--ink); color: var(--bg); font-size: 1rem;
-  font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif; font-weight: 500;
+  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; font-weight: 500;
 }
 .slide-controls button:not(.dot):hover { background: var(--accent); color: #fff; }
 .dots { display: flex; gap: .2rem; }
@@ -131,3 +130,14 @@ figure.photo figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}
   color: #666;
   margin-top: .4rem;
 }
+
+.wrap{max-width:1040px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:start;min-height:0}
+.role{margin:.5rem 0;font-size:1.15rem}.search{font-style:normal;font-weight:600}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.btn{color:#fff;background:var(--accent);margin-right:.6rem}
+.btn.alt{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+video{width:100%;aspect-ratio:16/9;background:var(--accent-soft);border:1px solid var(--line);border-radius:8px;display:block}
+.todo{border-style:dashed}
+footer{border-top:1px solid var(--line);padding:1.5rem 2rem;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.top{flex-direction:column;position:static}}
