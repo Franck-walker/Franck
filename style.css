@@ -141,3 +141,17 @@ video{width:100%;aspect-ratio:16/9;background:var(--accent-soft);border:1px soli
 .todo{border-style:dashed}
 footer{border-top:1px solid var(--line);padding:1.5rem 2rem;color:var(--muted);font-size:.9rem;text-align:center}
 @media (max-width:860px){.hero{grid-template-columns:1fr}.top{flex-direction:column;position:static}}
+
+/* Arrière-plan animé */
+html{background:linear-gradient(180deg,#eef4fb,#fff 45%,#f1f6fc) fixed}
+body{background:transparent}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.wrap{background:rgba(255,255,255,.82)}
+/* Choix de la langue */
+.lang{display:flex;border:1px solid var(--ink);border-radius:4px;overflow:hidden;flex:none}
+.lang button{border:0;background:#fff;color:var(--ink);font:700 .85rem "IBM Plex Sans",Arial,sans-serif;padding:.4rem .8rem;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+/* Photo d'accueil */
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,360px)}
+.portrait{aspect-ratio:2/3;height:auto;max-width:360px;justify-self:center;border-radius:14px;box-shadow:0 18px 40px rgba(16,35,61,.18)}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.portrait{order:-1;max-width:260px}}
